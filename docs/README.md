@@ -19,7 +19,7 @@ automation, and how anyone can check that an image is what it claims to be.
 
 ## Where things stand
 
-Last updated 2026-11-14.
+Last checked 2026-12-09; nothing in this table has changed since 2026-11-14.
 
 | Piece | State |
 |---|---|
