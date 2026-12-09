@@ -7,7 +7,7 @@ lockdown and start-up test, which does not use a GPU. GitHub's hosted runners
 have no GPU, so these two variants are built on a GPU server operated for
 MESA at CyVerse, through a **self-hosted runner**.
 
-> **Status, 2026-11-14.** The release workflow's request for a GPU build is
+> **Status, 2026-12-09.** The release workflow's request for a GPU build is
 > written and tested with stand-ins. The builder workflow is written, and
 > its check of the CPU image's attestation was tried by hand against a real
 > image (it refused one built from a branch), but the workflow itself has
